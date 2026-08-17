@@ -1,0 +1,10 @@
+192.168.1.1 - juan [13/05/2026:10:00:00 -0300] "GET /index.html HTTP/1.1" 200 1234 "-" "Mozilla/5.0"
+- pedro [13/05/2026:10:05:00 -0300] "POST /login HTTP/1.1" 200 500 "-" "Mozilla/5.0"
+10.0.0.5 - - 13/05/2026:10:10:00 -0300] "GET /productos HTTP/1.1" 404 0 "-" "Chrome/90.0"
+192.168.1.1 - juan [13/05/2026:10:15:00 -0300] GET /style.css HTTP/1.1 200 850 "-" "Mozilla/5.0"
+192.168.1.1 - juan [13/05/2026:10:16:00 -0300] "GET /logo.png HTTP/1.1" DOSCIENTOS 1024 "-" "Mozilla/5.0"
+172.16.0.10 - maria [13/05/2026:10:20:00 -0300] "GET /admin HTTP/1.1" 403 0 "-" "Safari/537.36"
+10.0.0.5 - - [13/05/2026:10:25:00 -0300] "GET /contacto HTTP/1.1" 200 2048 "-" "Chrome/90.0"
+192.168.1.2 - pedro [13/05/2026:10:30:00 -0300] "GET /index.html HTTP/1.1" 301 0 "-" "Mozilla/5.0"
+esta linea no tiene nada que ver con un log
+192.168.1.2 - pedro [13/05/2026:10:31:00 -0300] "GET /home.html HTTP/1.1" 200 1250 "-" "Mozilla/5.0"
